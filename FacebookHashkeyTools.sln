@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookHashkeyTools", "src\FacebookHashkeyTools\FacebookHashkeyTools.csproj", "{8AE3F256-225A-4F0E-AF17-F8AC369E8460}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookHashkeyTools.Gui", "src\FacebookHashkeyTools.Gui\FacebookHashkeyTools.Gui.csproj", "{0B22A37B-1D56-4513-9A48-52844C8D8821}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FacebookHashkeyTools.Tests", "tests\FacebookHashkeyTools.Tests\FacebookHashkeyTools.Tests.csproj", "{70103117-CBF9-44A5-83A1-F87824F1C826}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AE3F256-225A-4F0E-AF17-F8AC369E8460}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AE3F256-225A-4F0E-AF17-F8AC369E8460}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AE3F256-225A-4F0E-AF17-F8AC369E8460}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AE3F256-225A-4F0E-AF17-F8AC369E8460}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B22A37B-1D56-4513-9A48-52844C8D8821}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B22A37B-1D56-4513-9A48-52844C8D8821}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B22A37B-1D56-4513-9A48-52844C8D8821}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B22A37B-1D56-4513-9A48-52844C8D8821}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70103117-CBF9-44A5-83A1-F87824F1C826}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70103117-CBF9-44A5-83A1-F87824F1C826}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70103117-CBF9-44A5-83A1-F87824F1C826}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70103117-CBF9-44A5-83A1-F87824F1C826}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
